@@ -1,0 +1,3 @@
+[submodule "JYPAD"]
+	path = JYPAD
+	url = https://github.com/jinyaolin/JYPAD
