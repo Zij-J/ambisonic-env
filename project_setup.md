@@ -15,7 +15,7 @@ git lfs pull
 
 ### 安裝環境
 
-1. 跑 Resolume Arena, plugdata (standalone app 與 vst), Reaper installers
+1. 跑 Resolume Arena, plugdata (standalone app 與 vst), Voicemeeter, Reaper installers
 2. 以系統管理員執行 `set_env.bat`，它會:
    - 解壓 `ToscA-0.9.0-win\x64\vst\ToscA.dll` 到 VST 路徑 `C:\Program Files\Common Files\VST3`
    - 編譯 JYPAD 並放到 VST 路徑
@@ -41,8 +41,18 @@ git lfs pull
 6. Reaper 環繞音效表播放 > plugdata > Arena 播放
     - **暫停不會同步，請按停止鍵**
     - **更改播放中的 Playhead 不會同步**
-7. Reaper 環繞音效表音效聲音 > plugdata
-8. 多軌環繞音效
+7. Reaper 環繞音效表音效聲音 > Voice Meteer (win) / Blackhole (mac) > plugdata
+    - 開 Voice Meteer 
+    - Reaper > Options > Perference > Audio > Device
+      - Audio System: ASIO
+      - ASIO Driver: `VoiceMeteer Virtural ASIO`
+    - 每個音效 Track 的方格子:
+      - master track: delete  Output
+      - 音效 track: 
+        - 取消 Master send channel from/to
+        - Add new Hardware Output 選 VA-VAIO 1 或 2...
+    - Plugdata > Setting > Audio > Audio  Input 選 `VoiceMeteer Out B1`, 剛剛有多少 Output 就更新 Channel 數
+      - `adc 1 2 3` 輸出即可對應 VA-VAIO 1, 2, 3
 
 # For me
 
@@ -62,7 +72,7 @@ Steps
     - 改用 [ToscA](https://forum.ircam.fr/projects/detail/tosca/)
       - 播放 Reaper 時，ToscA 的 `output port` 綠燈會閃爍並送出 `/1/azim <value>`、`/1/elev <value>` 至 `127.0.0.1:4002`
     - 發現 JYPAD 就好
-  - Graphical Interface for Ambisonic ([JYPAD](https://github.com/jinyaolin/JYPAD))
+  - V Graphical Interface for Ambisonic ([JYPAD](https://github.com/jinyaolin/JYPAD))
     - `git submodule add https://github.com/jinyaolin/JYPAD`
     - `git submodule update --init --recursive`
 
@@ -78,4 +88,13 @@ plugdata 聲音 -> Resolume Arena FFT:
    - ToscA 介面 >  `mapping file` > `load...` 選擇 `mapping_with_dist.xml`
    - Reaper Track 的 `Trim`>  `azim`, `elev`,  `dist` 的 `Activate` 與 `Visible` > 可在時間軸按住 ctrl 繪製位置變化
    - 如果 plugdata 會閃退: puredata > `Tools` > `Find Externals ...` > 搜尋 `ELSE`, 下載 (如果需要手動安裝，記得將安裝位置放入 puredata > Files > `Edit Perferences` > Path)
+
+
+
+9.  Reaper track 音訊 > ambisonic FOA encoder by GPT-6
+       - 安裝 Reaper 時包含 ReaRoute，然後在 Reaper 與 plugdata standalone 的 audio device 都選擇 `ReaRoute ASIO`
+       - Reaper 的目標 track 經 Master 輸出至 ReaRoute channels 1/2
+       - plugdata 開啟 audio input channels 1/2 並啟用 DSP；`ambisonic_foa_encoder.pd` 會將左右聲道混成一個空間音源
+       - 以 ReaRoute channels 1/2 將音訊送進 patch；不要把 plugdata 的處理後輸出再路由回 Reaper 的輸入，避免回授
+
    -->
