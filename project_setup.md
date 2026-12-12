@@ -44,6 +44,9 @@ Steps
   - V [plugdata](https://plugdata.org/) 操控 [Resolume Arena](https://resolume.com/download/)
     - ~~[loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html) midi only, Resolume Arena must input with whole Audio~~
     - ~~[VoiceMeteer](https://vb-audio.com/Voicemeeter/) for FFT singal only~~
+    - save file location: `C:\Users\<username>\Documents\Resolume Arena\Compositions`
+    - 改輸出解析度: Composition > Setting > Save 
+    - ctrl + shift + d 關閉輸出
   - V [spat](https://forum.ircam.fr/projects/detail/spat/) in [plugdata](https://plugdata.org/) 
   - V Ambisonic in splat
   - V Reaper -> spat

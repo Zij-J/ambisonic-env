@@ -1,6 +1,0 @@
-#N canvas 827 239 734 565 12;
-#X obj 76 163 resolume_ctrl /composition/layers/1/clips/1/connect /composition/layers/1/clips/1/transport/position/behaviour/speed;
-#X floatatom 76 128 5 0 0 0 - - - 12;
-#X text 76 85 串接 Resolume Arena 改特效速度;
-#X text 134 127 range nomalized to [0.1];
-#X connect 1 0 0 0;
