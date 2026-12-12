@@ -1,6 +1,10 @@
 Env: Windows 11
 
 # For teammates
+
+main_ctrl
+
+
 ### clone repo
 ```
 git clone --recurse-submodules https://github.com/Zij-J/ambisonic-env.git
@@ -24,7 +28,7 @@ git lfs pull
 4. spat in plugdata
    - 把 spat5-pd-x64 移到喜歡的位置 e.g. `C:\Users\Public\Documents\plugdata\Extra\`
    - plugdata > Settings > Path > 把 `...\spat5-pd-x64\externals` 與 `...\spat5-pd-x64\patchers` 加入
-6. JYPad > plugdata (Spat)
+5. JYPad > plugdata (Spat)
     - 開 `bgm_with_ambisonic.rpp`
     - 選擇 / 新增 track > `FX` > 選 JYPAD 開啟
     - 操控：
@@ -34,6 +38,9 @@ git lfs pull
       - 單數球控制 `xy` (水平位置)
       - 雙數球控制 `z` (垂直位置)
       - 我在 `.pd` 暫時設定球半徑為 5 公尺
+6. Reaper 環繞音效表播放 > plugdata > Arena 播放
+    - **暫停不會同步，請按停止鍵**
+    - **更改播放中的 Playhead 不會同步**
 7. Reaper 環繞音效表音效聲音 > plugdata
 8. 多軌環繞音效
 
