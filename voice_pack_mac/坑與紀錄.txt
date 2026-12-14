@@ -1,0 +1,1 @@
+ambisonic_foa_encoder.pd 用pure data開才不會閃退 -> osc.receive 必須以 pure data 解決可以把原影片放入 Reaper 確認 Arena 播放與 Reaper 有同步紀錄 (目標)：主控 pd 同步 ArenaJAPAD 控制聲音位置單開 ambisonic_foa_encoder 收 Reaper 與 JYPAD 輸入可能方向:每個 ambisonic track 有 JYPAD (不同 track port 不同)用 Panoramix 
