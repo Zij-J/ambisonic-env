@@ -76,6 +76,15 @@ Steps
     - `git submodule add https://github.com/jinyaolin/JYPAD`
     - `git submodule update --init --recursive`
 
+### 繼承組員
+~~VoiceMeeter > pure data (input 改 64 channel)~~ VoiceMeeter Virtual Output 只能輸出 2 Channel
+- reaper 增加 hardware output 時，選 VM VAIO 1 / VM VAIO 2，再讓 input channel 從 1-2 -> 1-16 即可有 16 channel output
+
+聲音是 pre-baked 好的, 16 channel .wav file:   
+- Bake in Reaper: File > Render → Source 選 Selected tracks (stems) → Channels 設 16 輸出成 WAV
+- 測試: `環繞_64聲道_16ch離線測試.pd` 播放 
+  - pure data 的 Media > Audio Setting > Output Device 要選對
+  - Input 是 WAV，不用調整
 
 <!-- # Deprecated
 plugdata 聲音 -> Resolume Arena FFT:
