@@ -54,6 +54,11 @@ git lfs pull
     - Plugdata > Setting > Audio > Audio  Input 選 `VoiceMeteer Out B1`, 剛剛有多少 Output 就更新 Channel 數
       - `adc 1 2 3` 輸出即可對應 VA-VAIO 1, 2, 3
 
+### 新版
+
+Reaper: Options → Show REAPER resource path > 把 ring_panner_16ch.jsfx 放進 REAPER 的 Effects 資料夾
+
+
 # For me
 
 Steps

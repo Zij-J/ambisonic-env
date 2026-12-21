@@ -3,3 +3,5 @@ spat5-pd-x64
 .vscode
 
 *.reapeaks
+
+__pycache__/
