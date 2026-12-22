@@ -1,11 +1,11 @@
-<REAPER_PROJECT 0.1 "7.86/win64" 1797846373 0
+<REAPER_PROJECT 0.1 "7.86/win64" 1797950738 0
   RIPPLE 0 0
   GROUPOVERRIDE 0 0 0 0
   AUTOXFADE 129
   ENVATTACH 3
   POOLEDENVATTACH 0
   TCPUIFLAGS 0
-  MIXERUIFLAGS 11 48 6928
+  MIXERUIFLAGS 11 48 2520
   PEAKGAIN 1
   FEEDBACK 0
   PANLAW 1
@@ -13,9 +13,9 @@
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
   TIMEMODE 0 5 -1 30 0 0 -1 0
-  CURSOR 235
-  ZOOM 20.17496162464259 3817 0
-  VZOOMEX 2.3499999 2998
+  CURSOR 3
+  ZOOM 8.78108704454948 0 0
+  VZOOMEX 0 1002
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -28,8 +28,8 @@
   <APPLYFX_CFG
   >
   RENDER_FILE ""
-  RENDER_PATTERN ""
-  RENDER_FMT 0 2 48000
+  RENDER_PATTERN $project
+  RENDER_FMT 0 16 0
   RENDER_1X 0 0
   RENDER_RANGE 0 0 300.17 18 1000
   RENDER_RESAMPLE 3 0 1
@@ -70,7 +70,7 @@
   MASTERMUTESOLO 0
   MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 0
   MASTERHWOUT
-  MASTER_NCH 2 2
+  MASTER_NCH 16 2
   MASTER_VOLUME 1 0 -1 -1 1
   MASTER_FX 1
   MASTER_TRACKID {C81AFCEA-505B-4798-A9B2-0565EF8FCDC8}
@@ -1032,7 +1032,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.3 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -1195,7 +1195,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 0 0.8 1 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -1434,7 +1434,7 @@
     PEAKCOL 32548991
     BEAT -1
     AUTOMODE 0
-    VOLPAN 1 0 -1 -1 1
+    VOLPAN 0.0000034396519 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1463,7 +1463,7 @@
     PEAKCOL 21804262
     BEAT -1
     AUTOMODE 0
-    VOLPAN 1 0 -1 -1 1
+    VOLPAN 0.00280048851938 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1577,7 +1577,7 @@
     PEAKCOL 21804262
     BEAT -1
     AUTOMODE 0
-    VOLPAN 1 0 -1 -1 1
+    VOLPAN 0.00224160078436 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1754,7 +1754,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 0 0.8 0.7 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -2810,7 +2810,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
     LANEREC -1 -1 -1 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     TRACKHEIGHT 0 0 0 0 0 0 0
     INQ 0 0 0 0.5 100 0 0 100
@@ -2974,7 +2974,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0 0 0.8 0.5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.8 0 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3108,7 +3108,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        1 0.5 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        1 0 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3222,7 +3222,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.2 0 0 0.9 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3512,7 +3512,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.9 0.3 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.1 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3631,7 +3631,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 1 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3716,7 +3716,7 @@
     PEAKCOL 27639637
     BEAT -1
     AUTOMODE 0
-    VOLPAN 1 0 -1 -1 1
+    VOLPAN 1.48015541418744 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -3740,7 +3740,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.3 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -4814,58 +4814,6 @@
       GUID {9566D082-8843-4570-9498-45400BBB834C}
       <SOURCE FLAC
         FILE "音軌/27 遊戲_音樂.flac"
-      >
-    >
-  >
-  <TRACK {994C469D-8D26-433E-826A-09D17F07A81E}
-    NAME "環繞主體 完整版（BlackHole 只有 16ch 時才用：取消這軌靜音、改把 DJ 版靜音）→ 輸出 1-16"
-    PEAKCOL 32548991
-    BEAT -1
-    AUTOMODE 0
-    VOLPAN 1 0 -1 -1 1
-    MUTESOLO 1 0 0
-    IPHASE 0
-    PLAYOFFS 0 1
-    ISBUS 0 0
-    BUSCOMP 0 0 0 0 0
-    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
-    LANEREC -1 -1 -1 0
-    SEL 0
-    REC 0 0 1 0 0 0 0 0
-    TRACKHEIGHT 0 0 0 0 0 0 0
-    INQ 0 0 0 0.5 100 0 0 100
-    NCHAN 16
-    FX 1
-    TRACKID {994C469D-8D26-433E-826A-09D17F07A81E}
-    PERF 0
-    MIDIOUT -1 -1
-    MAINSEND 0 0
-    HWOUT 0 0 1 0 0 0 8192 -1:U -1
-    <FXCHAIN
-      SHOW 0
-      LASTSEL 0
-      DOCKED 0
-    >
-    <ITEM
-      POSITION 0
-      SNAPOFFS 0
-      LENGTH 300.17
-      LOOP 0
-      ALLTAKES 0
-      FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
-      FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
-      MUTE 0 0
-      SEL 0
-      IGUID {C2A10138-4974-420A-9E49-A8B0D9EEABAC}
-      IID 3
-      NAME "環繞主體 完整版（BlackHole 只有 16ch 時才用：取消這軌靜音、改把 DJ 版靜音）→ 輸出 1-16"
-      VOLPAN 1 0 1 -1
-      SOFFS 0
-      PLAYRATE 1 1 0 -1 0 0.0025
-      CHANMODE 0
-      GUID {115233B7-C715-48E5-9B71-016DB28AE2F5}
-      <SOURCE WAVE
-        FILE "環繞/環繞主體_完整_16ch.wav"
       >
     >
   >

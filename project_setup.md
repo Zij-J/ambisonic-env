@@ -58,6 +58,9 @@ git lfs pull
 
 Reaper: Options → Show REAPER resource path > 把 ring_panner_16ch.jsfx 放進 REAPER 的 Effects 資料夾
 
+最終 setup:   
+夢境_環繞_LiveMix.rpp > render 成 16 channel   
+夢境_環繞.rpp + main_ctrl.pd + 環繞_64聲道_LiveMix.pd 來播放
 
 # For me
 
@@ -87,6 +90,8 @@ Steps
 
 聲音是 pre-baked 好的, 16 channel .wav file:   
 - Bake in Reaper: File > Render → Source 選 Selected tracks (stems) → Channels 設 16 輸出成 WAV
+  - 只有 8 channel? 那個是可以輸入數字的，手動輸入 16 即可   
+
 - 測試: `環繞_64聲道_16ch離線測試.pd` 播放 
   - pure data 的 Media > Audio Setting > Output Device 要選對
   - Input 是 WAV，不用調整
