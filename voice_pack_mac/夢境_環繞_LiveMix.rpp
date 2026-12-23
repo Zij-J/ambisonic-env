@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.86/win64" 1797950738 0
+<REAPER_PROJECT 0.1 "7.86/win64" 1798004869 0
   RIPPLE 0 0
   GROUPOVERRIDE 0 0 0 0
   AUTOXFADE 129
@@ -13,9 +13,9 @@
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
   TIMEMODE 0 5 -1 30 0 0 -1 0
-  CURSOR 3
-  ZOOM 8.78108704454948 0 0
-  VZOOMEX 0 1002
+  CURSOR 67
+  ZOOM 6.23854692180588 441 0
+  VZOOMEX 0 0
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -797,7 +797,7 @@
     PEAKCOL 32548991
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.18400575897145 0 -1 -1 1
+    VOLPAN 0.27991910429543 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1195,7 +1195,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 0 0.8 1 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -1434,7 +1434,7 @@
     PEAKCOL 32548991
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.0000034396519 0 -1 -1 1
+    VOLPAN 0.68899412821633 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1463,7 +1463,7 @@
     PEAKCOL 21804262
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.00280048851938 0 -1 -1 1
+    VOLPAN 1 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1577,7 +1577,7 @@
     PEAKCOL 21804262
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.00224160078436 0 -1 -1 1
+    VOLPAN 1 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1701,7 +1701,7 @@
     PEAKCOL 32548991
     BEAT -1
     AUTOMODE 0
-    VOLPAN 1 0 -1 -1 1
+    VOLPAN 0.68899412821633 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -1754,7 +1754,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 0 0.8 0.7 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -2974,7 +2974,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.8 0 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0 0 0.8 0.5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3108,7 +3108,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        1 0 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        1 0.5 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3488,7 +3488,7 @@
     PEAKCOL 21804262
     BEAT -1
     AUTOMODE 0
-    VOLPAN 0.26529707233193 0 -1 -1 1
+    VOLPAN 0.60115247317422 0 -1 -1 1
     MUTESOLO 0 0 0
     IPHASE 0
     PLAYOFFS 0 1
@@ -3512,7 +3512,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.1 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.8 0.5 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3631,7 +3631,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.5 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.5 0.1 1 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -3740,7 +3740,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS ring_panner_16ch.jsfx ring_panner_16ch
-        0.3 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        0.4 0.1 0 0.8 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
