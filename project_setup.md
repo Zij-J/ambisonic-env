@@ -54,13 +54,15 @@ git lfs pull
     - Plugdata > Setting > Audio > Audio  Input 選 `VoiceMeteer Out B1`, 剛剛有多少 Output 就更新 Channel 數
       - `adc 1 2 3` 輸出即可對應 VA-VAIO 1, 2, 3
 
-### 新版
+### 最終版
 
 Reaper: Options → Show REAPER resource path > 把 ring_panner_16ch.jsfx 放進 REAPER 的 Effects 資料夾
 
-最終 setup:   
-夢境_環繞_LiveMix.rpp > render 成 16 channel   
-夢境_環繞.rpp + main_ctrl.pd + 環繞_64聲道_LiveMix.pd 來播放
+最終科教館 setup:   
+1. `夢境_環繞_LiveMix.rpp` > render 成 16 channel `voice_pack_mac\prebaked_mix\環繞主體_完整_16ch.wav` 放入 `夢境_環繞.rpp`   
+2. `夢境_環繞.rpp` (含 main_ctrl.pd 等 plugdata) + `環繞\環繞_64聲道_LiveMix.pd` 來播放
+
+在 windows 可以直接用 `夢境_環繞_LiveMix.rpp` + VoiceMeeter +  `環繞\環繞_64聲道_LiveMix.pd` 播放，測試 Mix 結果
 
 # For me
 
